@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from loguru import logger
 
-app = FastAPI(title="TigerX Rebalance (TXR)", version="1.0.0")
+app = FastAPI(title="TigerX Rebalance (TXR)", version="1.0.0") # change
 
 class PlanRequest(BaseModel):
     as_of_date: str

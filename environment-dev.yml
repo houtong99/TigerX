@@ -1,0 +1,22 @@
+name: tigerx-dev
+channels: [conda-forge, defaults]
+dependencies:
+  - python=3.12
+  - pandas>=2.2
+  - numpy
+  - sqlalchemy
+  - pyodbc
+  - pip
+  - pip:
+      - fastapi
+      - uvicorn[standard]
+      - python-dotenv
+      - pulp
+      - httpx
+      - tenacity
+      - loguru
+      - apscheduler
+      - pydantic
+      - pytest
+      - ruff
+      - mypy

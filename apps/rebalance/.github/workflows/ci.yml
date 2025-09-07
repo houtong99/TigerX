@@ -1,0 +1,24 @@
+name: ci
+on:
+  push:
+    branches: [ main, feat/**, fix/** ]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          activate-environment: tigerx
+          environment-file: environment.yml
+          auto-activate-base: false
+      - name: Run checks & tests
+        shell: bash -l {0}
+        run: |
+          python -V
+          pip install pytest pytest-cov ruff mypy
+          ruff check .
+          mypy src || true
+          pytest -q

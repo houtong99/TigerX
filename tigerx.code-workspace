@@ -1,0 +1,46 @@
+{
+  "folders": [
+    {
+      "path": "apps/rebalance"
+    },
+    {
+      "path": "apps/reports-service"
+    },
+    {
+      "path": "apps/console"
+    },
+    {
+      "path": "apps/bridge"
+    },
+    {
+      "path": "libs/core"
+    },
+    {
+      "path": "libs/io"
+    },
+    {
+      "path": "libs/optim"
+    },
+    {
+      "path": "infra"
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "tigerx-dev",
+    "files.exclude": {
+      "**/__pycache__": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.vscode-pylance",
+      "GitHub.copilot",
+      "GitHub.copilot-chat",
+      "eamodio.gitlens",
+      "ms-mssql.mssql",
+      "ms-toolsai.jupyter",
+      "ms-azuretools.vscode-docker"
+    ]
+  }
+}

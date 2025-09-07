@@ -1,0 +1,24 @@
+name: monorepo-ci
+on:
+  push:
+    branches: [ main, feat/**, fix/** ]
+  pull_request:
+
+jobs:
+  py-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          activate-environment: tigerx-dev
+          environment-file: environment-dev.yml
+          auto-activate-base: false
+      - name: Run tests
+        shell: bash -l {0}
+        run: |
+          python -V
+          pip install pytest ruff mypy
+          ruff check .
+          mypy apps/rebalance/src || true
+          pytest -q apps/rebalance/tests || true

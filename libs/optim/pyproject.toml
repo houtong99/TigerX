@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tigerx-optim"
+version = "0.0.1"
+description = "TigerX shared library: optim"
+requires-python = ">=3.12"

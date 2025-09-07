@@ -1,0 +1,8 @@
+{
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "git.autofetch": true,
+  "git.pullRebase": true,
+  "git.enableSmartCommit": true
+}

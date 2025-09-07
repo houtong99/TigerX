@@ -1,0 +1,7 @@
+{
+  "python.analysis.typeCheckingMode": "off",
+  "editor.formatOnSave": true,
+  "git.autofetch": true,
+  "git.pullRebase": true,
+  "git.enableSmartCommit": true
+}
